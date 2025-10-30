@@ -1,0 +1,10 @@
+.pytest_cache
+__pycache__
+downloaded_files
+*.pyc
+latest_logs
+nptel_user
+scrape_results
+*.md
+!prompt.md
+!results/study_materials/*.md
